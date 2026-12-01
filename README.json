@@ -44,11 +44,11 @@
             "id": 1313463885,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:31:48Z",
-            "open_issues": 152,
+            "last_commit": "2026-12-01T00:03:50Z",
+            "open_issues": 137,
             "owner": "ktwu01",
             "repo": "benchmark-radar",
-            "stars": 416,
+            "stars": 418,
             "topics": [
               "agent-benchmark",
               "agent-benchmarking",
@@ -166,10 +166,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-20T18:15:55Z",
-                    "open_issues": 29,
+                    "open_issues": 30,
                     "owner": "Arena-OSS",
                     "repo": "arena-hard-auto",
-                    "stars": 1087,
+                    "stars": 1088,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -232,7 +232,7 @@
                     "open_issues": 27,
                     "owner": "FranxYao",
                     "repo": "chain-of-thought-hub",
-                    "stars": 2775,
+                    "stars": 2776,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -253,7 +253,7 @@
                     "open_issues": 18,
                     "owner": "jeinlee1991",
                     "repo": "chinese-llm-benchmark",
-                    "stars": 6533,
+                    "stars": 6537,
                     "topics": [
                       "agentic-ai",
                       "artificial-intelligence",
@@ -982,7 +982,7 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2024-08-06T21:25:06Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "princeton-nlp",
                     "repo": "LM-Science-Tutor",
                     "stars": 50,
@@ -1070,7 +1070,7 @@
                     "open_issues": 18,
                     "owner": "StonyBrookNLP",
                     "repo": "appworld",
-                    "stars": 564,
+                    "stars": 567,
                     "topics": [
                       "acl-2024",
                       "ai-agents",
@@ -1259,7 +1259,7 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-04-24T17:33:44Z",
-                    "open_issues": 19,
+                    "open_issues": 20,
                     "owner": "openai",
                     "repo": "mle-bench",
                     "stars": 1807,
@@ -1457,10 +1457,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-29T06:10:45Z",
-                "open_issues": 121,
+                "open_issues": 122,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
-                "stars": 18097,
+                "stars": 18098,
                 "topics": [
                   "chain-of-thought",
                   "in-context-learning",
@@ -1680,7 +1680,7 @@
                     "open_issues": 5,
                     "owner": "Hritikbansal",
                     "repo": "videophy",
-                    "stars": 217,
+                    "stars": 216,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -1757,7 +1757,7 @@
                     "open_issues": 0,
                     "owner": "open-compass",
                     "repo": "GTA",
-                    "stars": 154,
+                    "stars": 153,
                     "topics": [
                       "llm-agent",
                       "llm-evaluation"
@@ -1871,10 +1871,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-17T08:54:35Z",
-                    "open_issues": 102,
+                    "open_issues": 104,
                     "owner": "TIGER-AI-Lab",
                     "repo": "WebsiteBench",
-                    "stars": 846,
+                    "stars": 866,
                     "topics": [
                       "agent-evaluation",
                       "ai",
@@ -1965,7 +1965,7 @@
                     "open_issues": 5,
                     "owner": "SUFE-AIFLM-Lab",
                     "repo": "FinEval",
-                    "stars": 292,
+                    "stars": 293,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -2203,7 +2203,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:23:49.278Z",
+    "last_updated": "2026-12-01T04:00:13.915Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome leaderboard-oriented resources for AI domain",
@@ -2212,7 +2212,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-25T11:14:14Z",
-      "open_issues": 4,
+      "open_issues": 6,
       "owner": "SAILResearch",
       "repo": "awesome-ai-leaderboard",
       "stars": 383,
