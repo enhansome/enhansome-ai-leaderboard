@@ -39,16 +39,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "The largest and latest Living Database and Search Engine for AI Benchmarks and Evaluation. Track 52,867+ AI benchmark, eval, dataset, and data-quality records from 41 public sources, with linked evidence and daily updates. Every benchmark with the paper, code, dataset and scores on record for it.",
+            "description": "The largest and latest Living Database and Search Engine for AI Benchmarks and Evaluation. Track 60,000+ AI benchmark, eval, dataset, and data-quality records from 41 public sources, with linked evidence and daily updates. Every benchmark with the paper, code, dataset and scores on record for it.",
             "homepage": "https://benchmark-radar.org/",
             "id": 1313463885,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T00:03:50Z",
-            "open_issues": 137,
+            "last_commit": "2026-12-02T05:38:24Z",
+            "open_issues": 135,
             "owner": "ktwu01",
             "repo": "benchmark-radar",
-            "stars": 418,
+            "stars": 421,
             "topics": [
               "agent-benchmark",
               "agent-benchmarking",
@@ -169,7 +169,7 @@
                     "open_issues": 30,
                     "owner": "Arena-OSS",
                     "repo": "arena-hard-auto",
-                    "stars": 1088,
+                    "stars": 1090,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -232,7 +232,7 @@
                     "open_issues": 27,
                     "owner": "FranxYao",
                     "repo": "chain-of-thought-hub",
-                    "stars": 2776,
+                    "stars": 2777,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -253,7 +253,7 @@
                     "open_issues": 18,
                     "owner": "jeinlee1991",
                     "repo": "chinese-llm-benchmark",
-                    "stars": 6537,
+                    "stars": 6538,
                     "topics": [
                       "agentic-ai",
                       "artificial-intelligence",
@@ -342,7 +342,7 @@
                     "open_issues": 24,
                     "owner": "GAIR-NLP",
                     "repo": "factool",
-                    "stars": 938,
+                    "stars": 939,
                     "topics": [
                       "chatgpt",
                       "fact-checking",
@@ -370,7 +370,7 @@
                     "open_issues": 9,
                     "owner": "YJiangcm",
                     "repo": "FollowBench",
-                    "stars": 121,
+                    "stars": 122,
                     "topics": [
                       "benchmark",
                       "constraints",
@@ -796,7 +796,7 @@
                     "open_issues": 5,
                     "owner": "GAIR-NLP",
                     "repo": "OpenResearcher",
-                    "stars": 510,
+                    "stars": 511,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -838,7 +838,7 @@
                     "open_issues": 24,
                     "owner": "THUDM",
                     "repo": "ReST-MCTS",
-                    "stars": 712,
+                    "stars": 713,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -1067,10 +1067,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-15T19:05:43Z",
-                    "open_issues": 18,
+                    "open_issues": 19,
                     "owner": "StonyBrookNLP",
                     "repo": "appworld",
-                    "stars": 567,
+                    "stars": 568,
                     "topics": [
                       "acl-2024",
                       "ai-agents",
@@ -1262,7 +1262,7 @@
                     "open_issues": 20,
                     "owner": "openai",
                     "repo": "mle-bench",
-                    "stars": 1807,
+                    "stars": 1810,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -1457,7 +1457,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-29T06:10:45Z",
-                "open_issues": 122,
+                "open_issues": 123,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
                 "stars": 18098,
@@ -1748,16 +1748,16 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "[NeurIPS 2024 D&B] GTA: A Benchmark for General Tool Agents & [arXiv 2026] GTA-2",
+                    "description": "[NeurIPS 2024 D&B] GTA: A Benchmark for General Tool Agents & [TPAMI 2026] GTA-2",
                     "homepage": null,
                     "id": 811330900,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-10T06:53:06Z",
+                    "last_commit": "2026-12-01T06:15:47Z",
                     "open_issues": 0,
                     "owner": "open-compass",
                     "repo": "GTA",
-                    "stars": 153,
+                    "stars": 154,
                     "topics": [
                       "llm-agent",
                       "llm-evaluation"
@@ -1874,7 +1874,7 @@
                     "open_issues": 104,
                     "owner": "TIGER-AI-Lab",
                     "repo": "WebsiteBench",
-                    "stars": 866,
+                    "stars": 897,
                     "topics": [
                       "agent-evaluation",
                       "ai",
@@ -1916,7 +1916,7 @@
                     "open_issues": 57,
                     "owner": "sierra-research",
                     "repo": "tau-bench",
-                    "stars": 1518,
+                    "stars": 1519,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:07:02.734Z"
@@ -2203,7 +2203,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:00:13.915Z",
+    "last_updated": "2026-12-02T11:54:21.499Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome leaderboard-oriented resources for AI domain",
@@ -2215,7 +2215,7 @@
       "open_issues": 6,
       "owner": "SAILResearch",
       "repo": "awesome-ai-leaderboard",
-      "stars": 383,
+      "stars": 384,
       "topics": [
         "ai-agent",
         "artificial-intelligence",
